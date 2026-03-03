@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions - UnblockX VPN</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0a0a0f;
+            color: #c8c8d0;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1a0a2e 0%, #16082b 50%, #0d1117 100%);
+            border-bottom: 1px solid rgba(139, 92, 246, 0.15);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px);
+        }
+
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #7c3aed, #a855f7);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: -0.3px;
+        }
+
+        .logo-text span {
+            color: #a855f7;
+        }
+
+        .back-link {
+            color: #a855f7;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: #c084fc;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(180deg, #1a0a2e 0%, #0a0a0f 100%);
+            padding: 60px 24px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero .subtitle {
+            color: #8b8b9e;
+            font-size: 15px;
+        }
+
+        .hero .subtitle strong {
+            color: #a855f7;
+            font-weight: 600;
+        }
+
+        .hero-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(168, 85, 247, 0.05));
+            border: 1px solid rgba(139, 92, 246, 0.25);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: #a855f7;
+            stroke-width: 1.5;
+        }
+
+        /* Content */
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .section {
+            background: linear-gradient(145deg, #111118 0%, #0e0e15 100%);
+            border: 1px solid rgba(139, 92, 246, 0.08);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 20px;
+            transition: border-color 0.3s;
+        }
+
+        .section:hover {
+            border-color: rgba(139, 92, 246, 0.2);
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: rgba(139, 92, 246, 0.1);
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #a855f7;
+            flex-shrink: 0;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .icon {
+            width: 32px;
+            height: 32px;
+            background: rgba(139, 92, 246, 0.1);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .section h2 .icon svg {
+            width: 16px;
+            height: 16px;
+            fill: none;
+            stroke: #a855f7;
+            stroke-width: 2;
+        }
+
+        .section p {
+            margin-bottom: 12px;
+            font-size: 14.5px;
+            color: #9e9eb0;
+        }
+
+        .section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section ul {
+            list-style: none;
+            margin: 12px 0;
+            padding: 0;
+        }
+
+        .section ul li {
+            padding: 8px 0 8px 24px;
+            position: relative;
+            font-size: 14.5px;
+            color: #9e9eb0;
+        }
+
+        .section ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 6px;
+            height: 6px;
+            background: #7c3aed;
+            border-radius: 50%;
+        }
+
+        /* Highlight Box */
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, rgba(168, 85, 247, 0.03) 100%);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 16px 0;
+        }
+
+        .highlight-box p {
+            color: #c8c8d0;
+            font-weight: 500;
+        }
+
+        .highlight-box strong {
+            color: #a855f7;
+        }
+
+        /* Divider */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.2), transparent);
+            margin: 8px 0;
+            border: none;
+        }
+
+        /* Contact Card */
+        .contact-card {
+            background: linear-gradient(135deg, #1a0a2e, #140828);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .contact-card a {
+            color: #a855f7;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .contact-card a:hover {
+            color: #c084fc;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid rgba(139, 92, 246, 0.1);
+            padding: 32px 24px;
+            text-align: center;
+            color: #4a4a5e;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: #7c3aed;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .section {
+                padding: 24px 20px;
+            }
+
+            .header-inner {
+                padding: 0 16px;
+            }
+
+            .content {
+                padding: 0 16px 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">UBX</div>
+                <div class="logo-text">UnBlock<span>X</span></div>
+            </a>
+            <a href="index.html" class="back-link">&larr; Back to Home</a>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h1>Terms and Conditions</h1>
+        <p class="subtitle"><strong>Last Updated:</strong> March 4, 2026</p>
+    </div>
+
+    <div class="content">
+
+        <!-- 1. Acceptance of Terms -->
+        <div class="section">
+            <h2>
+                <div class="section-number">1</div>
+                Acceptance of Terms
+            </h2>
+            <p>By accessing or using <strong style="color:#fff">UnblockX VPN</strong> ("Service"), you agree to be bound by these Terms and Conditions. If you disagree with any part of these terms, you may not access the Service.</p>
+        </div>
+
+        <!-- 2. Service Description -->
+        <div class="section">
+            <h2>
+                <div class="section-number">2</div>
+                Service Description
+            </h2>
+            <p><strong style="color:#fff">UnblockX VPN</strong> is a virtual private network service that provides secure, encrypted internet connections. The Service is provided "as is" and "as available" without warranties of any kind.</p>
+        </div>
+
+        <!-- 3. User Responsibilities -->
+        <div class="section">
+            <h2>
+                <div class="section-number">3</div>
+                User Responsibilities
+            </h2>
+            <p>When using our Service, you agree to:</p>
+            <ul>
+                <li>Comply with all applicable laws and regulations</li>
+                <li>Not use the Service for any illegal activities</li>
+                <li>Not attempt to breach or circumvent the Service's security</li>
+                <li>Not resell or redistribute the Service</li>
+                <li>Maintain the confidentiality of your account credentials</li>
+            </ul>
+        </div>
+
+        <!-- 4. Service Limitations -->
+        <div class="section">
+            <h2>
+                <div class="section-number">4</div>
+                Service Limitations
+            </h2>
+            <p>We reserve the right to:</p>
+            <ul>
+                <li>Modify or discontinue any part of the Service without notice</li>
+                <li>Limit service availability in certain jurisdictions</li>
+                <li>Implement bandwidth or data transfer restrictions</li>
+                <li>Block certain types of traffic for security reasons</li>
+            </ul>
+        </div>
+
+        <!-- 5. Payment Terms -->
+        <div class="section">
+            <h2>
+                <div class="section-number">5</div>
+                Payment Terms
+            </h2>
+            <p>For paid services:</p>
+            <ul>
+                <li>All fees are non-refundable unless required by law</li>
+                <li>Subscription fees are charged at the beginning of each billing period</li>
+                <li>You may cancel your subscription at any time</li>
+                <li>Prices may change with reasonable notice</li>
+            </ul>
+        </div>
+
+        <hr class="divider">
+
+        <!-- 6. Privacy and Data Protection -->
+        <div class="section">
+            <h2>
+                <div class="section-number">6</div>
+                Privacy and Data Protection
+            </h2>
+            <p>Our privacy practices are governed by our <a href="privacy-policy.html" style="color:#a855f7;text-decoration:none;font-weight:600;">Privacy Policy</a>. By using the Service, you agree to our collection and use of information as described in the Privacy Policy.</p>
+        </div>
+
+        <!-- 7. Intellectual Property -->
+        <div class="section">
+            <h2>
+                <div class="section-number">7</div>
+                Intellectual Property
+            </h2>
+            <p>All content, features, and functionality of the Service are owned by <strong style="color:#fff">UnboundTech UG</strong> and are protected by international copyright, trademark, and other intellectual property laws.</p>
+        </div>
+
+        <!-- 8. Termination -->
+        <div class="section">
+            <h2>
+                <div class="section-number">8</div>
+                Termination
+            </h2>
+            <p>We may terminate or suspend your access to the Service immediately, without prior notice, for:</p>
+            <ul>
+                <li>Violations of these Terms</li>
+                <li>Illegal or unauthorized use of the Service</li>
+                <li>Non-payment of fees</li>
+                <li>As required by law or government authorities</li>
+            </ul>
+        </div>
+
+        <!-- 9. Limitation of Liability -->
+        <div class="section">
+            <h2>
+                <div class="section-number">9</div>
+                Limitation of Liability
+            </h2>
+            <p>To the maximum extent permitted by law, <strong style="color:#fff">UnboundTech UG</strong> shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use or inability to use the Service.</p>
+        </div>
+
+        <!-- 10. Service Availability -->
+        <div class="section">
+            <h2>
+                <div class="section-number">10</div>
+                Service Availability
+            </h2>
+            <p>While we strive to provide uninterrupted service, we do not guarantee that the Service will be available at all times. We are not liable for any service interruptions or data loss.</p>
+        </div>
+
+        <!-- 11. Modifications to Terms -->
+        <div class="section">
+            <h2>
+                <div class="section-number">11</div>
+                Modifications to Terms
+            </h2>
+            <p>We reserve the right to modify these terms at any time. We will notify users of any material changes. Continued use of the Service after such modifications constitutes acceptance of the updated terms.</p>
+        </div>
+
+        <!-- 12. Governing Law -->
+        <div class="section">
+            <h2>
+                <div class="section-number">12</div>
+                Governing Law
+            </h2>
+            <div class="highlight-box">
+                <p>These terms shall be governed by and construed in accordance with the laws of <strong>Germany</strong>. Any disputes shall be subject to the exclusive jurisdiction of the courts in <strong>Berlin, Germany</strong>.</p>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <!-- Contact -->
+        <div class="section">
+            <h2>
+                <div class="icon" style="width:32px;height:32px;background:rgba(139,92,246,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                    <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:none;stroke:#a855f7;stroke-width:2;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                Contact Information
+            </h2>
+            <p>For any questions regarding these Terms and Conditions, please contact us at:</p>
+            <div class="contact-card">
+                <a href="mailto:unblockx@duck.com">unblockx@duck.com</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 <a href="index.html">UnblockX VPN</a>. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
